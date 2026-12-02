@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:55:53.848Z  
+**Submitted:** 2026-12-02T14:58:16.615Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,10 +80,7 @@ int main() {
 	    cin>>N;
 	    string S;
 	    std::cin >> S;
-	    if(N==1){
-	        std::cout << 0 << std::endl;
-	        return 0;
-	    }
+	    
 	    int i =0;
 	    int count_temp=1;
 	    int count_trios=0;
@@ -95,7 +92,6 @@ int main() {
 	                count_trios++;
 	                count_temp=1;
 	                i = j+1;
-	                j++;
 	            }
 	            j++;
 	        }
