@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:58:25.099Z  
+**Submitted:** 2026-12-02T15:01:35.093Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,24 +80,17 @@ int main() {
 	    cin>>N;
 	    string S;
 	    std::cin >> S;
-	    
-	    int i =0;
-	    int count_temp=1;
-	    int count_trios=0;
-	    for(int j =1;j<N;j++){
-	        while(S[i]==S[j]){
+	    int count =0;
+	    for(int i =2;i<N;i++){
+	        
+	        if(S[i-2]==s[i-1] && S[i-1]==S[i]){
+	            count++;
+	            i+=2;
 	            
-	            count_temp++;
-	            if(count_temp==3){
-	                count_trios++;
-	                count_temp=1;
-	                i = j+1;
-	            }
-	            j++;
 	        }
-	        i++;
 	    }
-	   std::cout << count_trios << std::endl;
+	    return count;
+	    
 	}
 
 }
