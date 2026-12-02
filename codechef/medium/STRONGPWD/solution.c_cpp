@@ -1,0 +1,27 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+	int T;
+	std::cin >> T;
+	while(T--){
+	    int N;
+	    cin>>N;
+	    string S;
+	    std::cin >> S;
+	    if(N==1){
+	        std::cout << 0 << std::endl;
+	    }
+	    int i =0;
+	    int count_temp=0;
+	    int count=0;
+	    for(int j =1;j<N;j++){
+	        while(S[i]==S[j]){
+	            j++;
+	            if(count+)
+	        }
+	    }
+	}
+
+}
