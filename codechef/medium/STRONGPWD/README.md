@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:54:59.471Z  
+**Submitted:** 2026-12-02T14:56:07.298Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -82,6 +82,7 @@ int main() {
 	    std::cin >> S;
 	    if(N==1){
 	        std::cout << 0 << std::endl;
+	        return 0;
 	    }
 	    int i =0;
 	    int count_temp=1;
