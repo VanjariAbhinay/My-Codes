@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:14:47.557Z  
+**Submitted:** 2026-12-02T15:16:32.543Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -96,7 +96,12 @@ int main() {
 	        }
 	        present_student++;
 	    }
-	    std::cout << std::count(arr.begin(), arr.end(), 1); << std::endl;
+	    int ans =0;
+	    for(int i =0;i<N;i++){
+	        if(arr[i]==1) ans++;
+	    }
+	    std::cout << ans << std::endl;
+	    
 	    
 	}
 
