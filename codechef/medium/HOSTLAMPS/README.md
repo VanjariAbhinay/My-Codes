@@ -63,47 +63,47 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:24:56.559Z  
+**Submitted:** 2026-12-02T15:29:28.406Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
+
 using namespace std;
 
 int main() {
-	// your code goes here
-	int t;
-	std::cin >> t;
-	while(t--){
-	    int N;
-	    cin>>N;
-	    std::vector<int> arr(N,0);
-	    int present_student= 1;
-	    int i =0;
-	    while(present_student<=N){
-	        while(i<N){
-	            if((i+1) % present_student==0){
-	                if(arr[i]==1){
-	                    arr[i]=0;
-	                }else{
-	                    arr[i]=1;
-	                }
-	            }
-	            i++;
-	        }
-	        i=0;
-	        present_student++;
-	    }
-	    int ans =0;
-	    for(int i =0;i<N;i++){
-	        if(arr[i]==1) ans++;
-	    }
-	    std::cout << ans << std::endl;
-	    
-	    
-	}
+    // your code goes here
+    int t;
+    std::cin >> t;
+    while (t--) {
+        int N;
+        cin >> N;
+        std::vector < int > arr(N, 1);
+        int present_student = 1;
+        int i = 0;
+        while (present_student <= N) {
+            while (i < N) {
+                if ((i + 1) % present_student == 0) {
+                    if (arr[i] == 1) {
+                        arr[i] = 0;
+                    } else {
+                        arr[i] = 1;
+                    }
+                }
+                i++;
+            }
+            i = 0;
+            present_student++;
+        }
+        int ans = 0;
+        for (int i = 0; i < N; i++) {
+            if (arr[i] == 1) ans++;
+        }
+        std::cout << ans << std::endl;
+
+
+    }
 
 }
-
 ```
 
 ---
