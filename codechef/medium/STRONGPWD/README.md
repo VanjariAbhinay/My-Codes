@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:52:38.994Z  
+**Submitted:** 2026-12-02T14:54:59.471Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -88,14 +88,15 @@ int main() {
 	    int count_trios=0;
 	    for(int j =1;j<N;j++){
 	        while(S[i]==S[j]){
-	            j++;
+	            
 	            count_temp++;
 	            if(count_temp==3){
 	                count_trios++;
-	                count_temp=0;
+	                count_temp=1;
 	                i = j+1;
 	                j++;
 	            }
+	            j++;
 	        }
 	        i++;
 	    }
