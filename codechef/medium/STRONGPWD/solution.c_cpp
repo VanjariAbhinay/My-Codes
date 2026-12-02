@@ -10,10 +10,7 @@ int main() {
 	    cin>>N;
 	    string S;
 	    std::cin >> S;
-	    if(N==1){
-	        std::cout << 0 << std::endl;
-	        return 0;
-	    }
+	    
 	    int i =0;
 	    int count_temp=1;
 	    int count_trios=0;
@@ -25,7 +22,6 @@ int main() {
 	                count_trios++;
 	                count_temp=1;
 	                i = j+1;
-	                j++;
 	            }
 	            j++;
 	        }
