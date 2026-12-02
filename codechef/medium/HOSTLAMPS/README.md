@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:16:37.541Z  
+**Submitted:** 2026-12-02T15:24:19.533Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,20 +80,17 @@ int main() {
 	    int present_student= 1;
 	    int i =0;
 	    while(present_student<=N){
-	        while(i+1 % present_student==0){
-	            if(arr[i]==1){
-	                if(i+1<N){
-	                    if(arr[i+1]==1){
-	                        arr[i+1]=0;
-	                    }else{
-	                        arr[i+1]=1;
-	                    }
+	        while(i<N){
+	            if((i+1) % present_student==0){
+	                if(arr[i]==1){
+	                    arr[i]=0;
+	                }else{
+	                    arr[i]=1;
 	                }
-	            }else{
-	                arr[i]=1;
 	            }
 	            i++;
 	        }
+	        i=0;
 	        present_student++;
 	    }
 	    int ans =0;
