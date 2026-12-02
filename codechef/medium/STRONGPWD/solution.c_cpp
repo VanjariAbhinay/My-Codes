@@ -13,14 +13,13 @@ int main() {
 	    int count =0;
 	    for(int i =2;i<N;i++){
 	        
-	        if(S[i-2]==s[i-1] && S[i-1]==S[i]){
+	        if(S[i-2]==S[i-1] && S[i-1]==S[i]){
 	            count++;
 	            i+=2;
 	            
 	        }
 	    }
-	    return count;
-	    
+	    std::cout << count << std::endl;
 	}
 
 }
